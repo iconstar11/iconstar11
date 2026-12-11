@@ -36,11 +36,6 @@
 
 ## GitHub stats
 
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=iconstar11&show_icons=true&count_private=true&theme=github_dark&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iconstar11&layout=compact&langs_count=8&theme=github_dark&hide_border=true" alt="Top languages" />
-</p>
-
 <img src="https://streak-stats.demolab.com?user=iconstar11&theme=github-dark-blue&hide_border=true" alt="Contribution streak" />
 
 ## Contribution snake
